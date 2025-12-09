@@ -1,0 +1,33 @@
+cd "/mnt/c/Users/HabbanIslam/OneDrive - Capacitas/Documents/DevOps/Git"
+
+git init
+git status
+git add
+git commit
+git remote add origin http..
+git push -u origin main
+
+git checkout -b feature-branch (shortcut for bottom 2 in 1 command)
+git branch branch feature-branch
+git checkout feature 
+
+--Made changes to read me file--
+git add ./
+git commit
+git push -u origin feature-branch (-u is same as --set-upstream)
+
+Then make a pull request in GitHub
+
+**Merge conflict***
+got to specific branch like > git checkout feature-branch
+git merge main
+make changes then merge..then git add and commit + push
+
+
+******
+git reset
+git revert
+git stash
+****Clone**
+cd C:// *address of where the repo u want to be saved*
+git clone https://github.com
